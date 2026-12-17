@@ -1,5 +1,10 @@
 # GNN IoT Intrusion Detection Benchmark
 
+> Results dashboard (Power BI):
+> [gnn_ids_powerbi](https://github.com/MsY2K4/gnn_ids_powerbi)
+> — interactive comparison of the 4 models, 3 imbalance strategies
+> and per-class F1 on Bot-IoT and ToN-IoT.
+
 Benchmarking four GNN architectures — GAT, GCN, GGNN, and GraphSAGE —
 against three training strategies for edge-level, multi-class network
 intrusion classification, on two IoT intrusion-detection datasets:
